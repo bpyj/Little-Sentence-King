@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Chinese Sentence Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="header-title">
+  <h1>拼句小达人</h1>
+  <span>Little Sentence Builder</span>
+</div>
+
+<div class="image-box" id="mainImage">
+  Image Placeholder
+</div>
+
+<div class="boxes" id="boxes"></div>
+
+<button id="correctContinueBtn" class="correct-continue-btn" onclick="showOverlay()">
+  继续 Continue
+</button>
+
+<div class="tiles" id="tiles"></div>
+
+<button class="back-btn" onclick="undo()">⬅️ Delete</button>
+
+<div class="overlay" id="overlay">
+  <div class="overlay-content">
+    <h2>你知道吗？</h2>
+    <div class="trivia-image" id="triviaImage">
+      Trivia Image Placeholder
+    </div>
+    <p id="trivia1"></p>
+    <p id="trivia2"></p>
+    <button class="continue-btn" onclick="nextLevel()">继续 Continue</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

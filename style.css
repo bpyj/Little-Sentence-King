@@ -1,0 +1,293 @@
+.header-title{
+  margin-top:18px;
+  line-height:1.2;
+}
+
+.header-title h1{
+  margin:0;
+  font-size:28px;
+}
+
+.header-title span{
+  font-size:14px;
+  color:#666;
+}
+
+body{
+  font-family: sans-serif;
+  margin:0;
+  background:#f5f7fb;
+  text-align:center;
+}
+
+/* IMAGE PLACEHOLDER */.image-box{
+  width:260px;
+  height:220px;
+  margin:20px auto;
+  padding:10px;
+  border:3px dashed #bbb;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:22px;
+  color:#888;
+  background:white;
+  border-radius:12px;
+  box-sizing:border-box;
+}
+
+.boxes{
+  display:inline-flex;
+  justify-content:center;
+  gap:10px;
+  margin:20px auto;
+}
+
+.boxes.success{
+  padding:10px;
+  border-radius:14px;
+  animation: rowGlow 0.7s infinite alternate;
+}
+
+@keyframes rowGlow{
+  from{ box-shadow: 0 0 10px rgba(0,255,136,0.5); }
+  to{ box-shadow: 0 0 28px rgba(0,255,136,0.95); }
+}
+
+.image-box.success{
+  border-color:#00c96b;
+  animation: imgGlow 0.7s infinite alternate;
+}
+
+@keyframes imgGlow{
+  from{ box-shadow: 0 0 10px rgba(0,255,136,0.5); }
+  to{ box-shadow: 0 0 28px rgba(0,255,136,0.95); }
+}
+
+.box{
+  width:45px;
+  height:45px;
+  border:2px solid #333;
+  font-size:28px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:white;
+  border-radius:6px;
+  user-select:none;
+  cursor:default;
+}
+
+.glow{
+  animation: glow 0.7s infinite alternate;
+  border-color:#00c96b !important;
+}
+
+@keyframes glow{
+  from{
+    box-shadow: 0 0 0px rgba(0,255,136,0.0),
+                0 0 10px rgba(0,255,136,0.6),
+                0 0 18px rgba(0,255,136,0.7);
+    transform: scale(1);
+  }
+  to{
+    box-shadow: 0 0 6px rgba(0,255,136,0.7),
+                0 0 18px rgba(0,255,136,0.9),
+                0 0 30px rgba(0,255,136,1);
+    transform: scale(1.03);
+  }
+}
+
+.wrong{
+  border-color:#ff3b30 !important;
+  box-shadow: 0 0 10px rgba(255,59,48,0.55);
+}
+
+.boxes.wrong{
+  padding:10px;
+  border-radius:14px;
+  box-shadow: 0 0 18px rgba(255,59,48,0.55);
+}
+
+.correct-continue-btn{
+  display:none;
+  margin:10px auto;
+  padding:12px 22px;
+  font-size:18px;
+  border-radius:10px;
+}
+
+.tiles{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:12px;
+  margin:25px;
+}
+
+.tile{
+  padding:12px 18px;
+  font-size:26px;
+  background:#ffffff;
+  border:2px solid #444;
+  border-radius:8px;
+  cursor:pointer;
+  user-select:none;
+}
+
+.tile.disabled{
+  opacity:0.3;
+  pointer-events:none;
+}
+
+.back-btn{
+  margin-top:10px;
+  padding:10px 20px;
+  font-size:16px;
+}
+
+.overlay{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.6);
+  display:none;
+  align-items:center;
+  justify-content:center;
+}
+
+.overlay-content{
+  background:white;
+  width:90%;
+  max-width:420px;
+  height:82vh;
+  max-height:640px;
+  padding:18px;
+  border-radius:14px;
+  text-align:center;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-start;
+  box-sizing:border-box;
+}
+
+.overlay h2{
+  margin:6px 0 10px 0;
+}
+
+.trivia-image{
+  height:42vh;
+  max-height:360px;
+  min-height:260px;
+  border:3px dashed #bbb;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin:12px 0 10px 0;
+  color:#888;
+  border-radius:12px;
+  flex-shrink:0;
+  box-sizing:border-box;
+}
+
+#trivia1, 
+#trivia2{
+  font-size:18px;
+  margin:8px 0;
+  line-height:1.35;
+}
+
+.continue-btn{
+  margin-top:auto;
+  padding:12px 18px;
+  font-size:18px;
+  border-radius:10px;
+}
+
+.level-img,
+.trivia-img{
+  max-width:100%;
+  max-height:100%;
+  object-fit:contain;
+  border-radius:12px;
+}
+
+/* LANDSCAPE PHONE */
+@media (orientation: landscape) and (max-height: 500px){
+
+  body{
+    overflow:auto;
+  }
+
+  .header-title{
+    margin-top:8px;
+  }
+
+  .header-title h1{
+    font-size:22px;
+  }
+
+  .header-title span{
+    font-size:12px;
+  }
+
+  .image-box{
+    width:fit-content;
+    min-width:160px;
+    max-width:60vw;
+    height:120px;
+    padding:8px;
+    margin:8px auto;
+  }
+
+  .boxes{
+    margin:8px;
+    gap:6px;
+  }
+
+  .box{
+    width:36px;
+    height:36px;
+    font-size:22px;
+  }
+
+  .tiles{
+    margin:10px;
+    gap:8px;
+  }
+
+  .tile{
+    padding:8px 12px;
+    font-size:22px;
+  }
+
+  .back-btn,
+  .correct-continue-btn{
+    margin-top:6px;
+    padding:8px 14px;
+    font-size:14px;
+  }
+
+  .overlay-content{
+    width:92%;
+    max-width:720px;
+    height:92vh;
+    padding:10px;
+  }
+
+  .trivia-image{
+    height:36vh;
+    min-height:120px;
+    max-height:180px;
+  }
+
+  #trivia1,
+  #trivia2{
+    font-size:15px;
+    margin:4px 0;
+  }
+
+  .continue-btn{
+    padding:8px 14px;
+    font-size:15px;
+  }
+}
